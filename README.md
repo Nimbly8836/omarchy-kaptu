@@ -2,6 +2,12 @@
 
 An Omarchy top-bar companion plugin (`io.github.nimbly8836.kaptu`) for **[Kaptu](https://github.com/Nimbly8836/kaptu)** — a lightweight screenshot, scrolling capture, screen recording, OCR, vector annotation & 3×3 capture gallery utility for Wayland / Hyprland.
 
+![Kaptu Omarchy Bar Widget & Capture Overlay](preview.png)
+
+## Demo
+
+![Kaptu Capture, Annotation, Recording HUD & 3×3 Gallery Demo](demo.gif)
+
 ## Features
 
 - **Left-click**: Launch Kaptu All-in-One capture overlay (`kaptu capture`)
